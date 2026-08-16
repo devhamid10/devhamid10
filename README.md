@@ -1,3 +1,4 @@
+```text
 ┌──[hamid@github]─[~]
 └─$ whoami
 
@@ -47,3 +48,4 @@ React       ███████░░░
 └─$ echo "keep coding."
 
 keep coding.
+```
