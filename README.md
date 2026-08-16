@@ -24,7 +24,7 @@ projects/    skills/    learning/    README.md
 C           █████░░░░░
 Linux       █████░░░░░
 HTML/CSS    ████████░░
-python      ███░░░░░░░
+Python      ███░░░░░░░
 React       ███████░░░
 
 ┌──[hamid@github]─[~/learning]
@@ -34,7 +34,7 @@ React       ███████░░░
 → Data Structures
 → Linux / Bash
 → Cybersecurity
-→ front-end Development
+→ Frontend Development
 
 ┌──[hamid@github]─[~]
 └─$ ./projects
