@@ -1,16 +1,49 @@
-## Hi there 👋
+┌──[hamid@github]─[~]
+└─$ whoami
 
-<!--
-**devhamid10/devhamid10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+hamid
+role        : developer
+environment : linux
+focus       : c / systems / web
+interest    : cybersecurity
+status      : learning...
 
-Here are some ideas to get you started:
+┌──[hamid@github]─[~]
+└─$ pwd
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+/home/hamid/developer
+
+┌──[hamid@github]─[~]
+└─$ ls
+
+projects/    skills/    learning/    README.md
+
+┌──[hamid@github]─[~/skills]
+└─$ cat stack.txt
+
+C           █████░░░░░
+Linux       █████░░░░░
+HTML/CSS    ████████░░
+python      ███░░░░░░░
+React       ███████░░░
+
+┌──[hamid@github]─[~/learning]
+└─$ cat current.txt
+
+→ Algorithms
+→ Data Structures
+→ Linux / Bash
+→ Cybersecurity
+→ front-end Development
+
+┌──[hamid@github]─[~]
+└─$ ./projects
+
+[01] E-commerce Platform
+[02] QR Menu
+[03] C Programming
+
+┌──[hamid@github]─[~]
+└─$ echo "keep coding."
+
+keep coding.
