@@ -26,7 +26,6 @@ C           █████░░░░░
 Linux       █████░░░░░
 HTML/CSS    ████████░░
 Python      ███░░░░░░░
-React       ███████░░░
 
 ┌──[hamid@github]─[~/learning]
 └─$ cat current.txt
