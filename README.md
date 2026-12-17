@@ -16,16 +16,32 @@ I built an offline Windows app that turns exam dates and available hours into a 
 
 I developed FocusFlow with AI assistance. The project uses **Electron, React, TypeScript and SQLite**. The screenshots show the real interface with fictional study data.
 
+## Libft
+
+What happens if a string splits into three words and the last allocation fails? In my implementation, `ft_split` releases the earlier words and the pointer array. The tests force a failure at each allocation to check that behaviour.
+
+[**Explore the 34 functions →**](https://github.com/devhamid10/libft#functions) · [Tests](https://github.com/devhamid10/libft/tree/main/tests) · [Build results](https://github.com/devhamid10/libft/actions)
+
+[![Libft — C11 static library, memory and strings](https://raw.githubusercontent.com/devhamid10/libft/main/assets/libft.svg)](https://github.com/devhamid10/libft)
+
+I wrote the original functions in **C**. This version builds a static library with **Make**, runs tests with **GCC and Clang** and checks memory use with sanitizers and Valgrind. [Review notes](https://github.com/devhamid10/libft/blob/main/docs/corrections.md) separate my original work from AI-assisted fixes and tooling.
+
+## C Programming Bootcamp
+
+A student record contains a name. If I copy the record, do I also own a new name? My day 15 exercise copies an address. By day 17 I was allocating independent names and handling partial failures.
+
+[**Browse the 21-day journal →**](https://github.com/devhamid10/bootcamp#daily-journal) · [Deep copies](https://github.com/devhamid10/bootcamp/blob/main/day17/arrays/deep_copy_and_free_an_array_student.c) · [Calculator](https://github.com/devhamid10/bootcamp/blob/main/mini_projects/calculator.c)
+
+[![C Bootcamp — from arrays and algorithms to deep copies](https://raw.githubusercontent.com/devhamid10/bootcamp/main/assets/bootcamp.svg)](https://github.com/devhamid10/bootcamp)
+
+I used **C, Linux and Git** to practise array algorithms, recursion, pointers and data structures. The journal includes 169 daily C files, a calculator and my original Libft. The [source audit](https://github.com/devhamid10/bootcamp/blob/main/docs/audit.md) records unfinished exercises and what I want to fix next.
+
 ## What I work with
 
 - **Programming** · C, Python
 - **Web development** · HTML, CSS
 - **Systems and tools** · Linux, Bash, Git, GitHub
 - **Currently studying** · Cybersecurity, algorithms, data structures and systems programming
-
-### C programming exercises
-
-I practise with small programs that print characters and numbers using `write()`. One exercise asks for every increasing combination of three digits, from `012` to `789`. Starting each loop one digit above the previous one keeps repeated digits and duplicate combinations out of the output.
 
 ## My cybersecurity journey
 
